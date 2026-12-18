@@ -18,6 +18,9 @@ updates:
     directories: [/, /.github/actions/prepare]
     schedule:
       interval: weekly
+    # Skip releases younger than 7 days, so a hijacked tag has time to be noticed.
+    cooldown:
+      default-days: 7
     groups:
       actions:
         patterns: ['*']
